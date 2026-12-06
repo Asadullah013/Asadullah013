@@ -17,7 +17,7 @@
 ### 👨‍💻 About
 
 - 🎓 BSCS student at **SMIU**
-- 🔬 Independent **AI / NLP** research
+- 🔬 **AI / NLP** research
 - 🌐 Building full-stack apps with **MERN**
 - 📊 Python and data analytics
 
