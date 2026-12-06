@@ -17,28 +17,6 @@
   </a>
 </p>
 
----
-
-### 👨‍🎓 Profile Summary &amp; Research Focus
-* **Education:** B.S. in Computer Science (BSCS), Sindh Madressatul Islam University (2023 – 2027)
-* **AI &amp; ML Research:** Process Reward Models (PRM) for mathematical reasoning, LLM evaluation, and agentic AI systems
-* **Engineering &amp; Analytics:** Full-stack web development (React, Node.js, Express, MongoDB), Python data science, statistical modeling, and interactive UI architecture
-
----
-
-### 🚀 Featured Projects
-* **StudySmart Web App:** Serverless, frontend-focused EdTech web app using React, Bootstrap, PDF.js, Tesseract.js (OCR), IndexedDB, and Gemma 3 4B API for document summarization, lecture Q&amp;A, CGPA calculation, and local notes.
-* **GPA &amp; CGPA Calculator Web App:** Built with React.js, JavaScript, Chart.js, Bootstrap, and custom CSS, supporting grading systems across 59 universities with interactive grade forecasting.
-* **Full-Stack E-Commerce Platform:** Built with HTML, CSS, JavaScript, Node.js, Express, and MongoDB Atlas featuring JWT authentication, customer/seller dashboards, cart, and order management.
-
----
-
-### 💼 Experience &amp; Certifications
-* **Frontend Developer Intern** — *Intern Intelligence* (Jul 2025 – Aug 2025, Remote)
-* **Teacher** — *Wisdom Academy* (Oct 2022 – Jan 2023, Karachi)
-* **Key Credentials:** Google Advanced Data Analytics Professional Certificate, Google AI Professional Certificate, Crash Course on Python (22+ total certifications)
-
----
 
 ### 🛠️ Tech Stack &amp; Tools
 
