@@ -17,6 +17,7 @@
   </a>
 </p>
 
+---
 
 ### 🛠️ Tech Stack &amp; Tools
 
@@ -48,9 +49,8 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📈 Contribution Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Asadullah013&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asadullah013&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Asadullah013&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution Graph" />
 </div>
