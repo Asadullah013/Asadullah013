@@ -3,15 +3,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Asadullah+Magsi;AI+ML+Researcher;MERN+Stack+Developer;Data+Analyst" alt="Typing SVG" />
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/asadullah-magsi-808597322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Asadullah013">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
 ---
 
 ### 🛠️ Tech Stack &amp; Tools
@@ -61,13 +52,13 @@
 ### Connect With Me
 
 <p>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:your-email@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/asadullah-magsi-808597322/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://your-portfolio-link.com">
+  <a href="https://asadullahmagsi.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" />
   </a>
 </p>
