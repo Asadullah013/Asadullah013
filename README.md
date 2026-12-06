@@ -68,14 +68,21 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Asadullah013&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" height="165" alt="Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asadullah013&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" height="165" alt="Languages" />
+<img src="https://img.shields.io/github/followers/Asadullah013?style=for-the-badge&logo=github&color=1D4ED8&labelColor=0F172A" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Asadullah013?style=for-the-badge&logo=github&color=1D4ED8&labelColor=0F172A" alt="Stars" />
+<img src="https://img.shields.io/badge/Public%20Repos-View-1D4ED8?style=for-the-badge&logo=github&labelColor=0F172A" alt="Repos" />
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=Asadullah013&theme=tokyonight&hide_border=true&background=0F172A" alt="Streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/3B82F6/Asadullah013" width="85%" alt="Contributions" />
 
 </div>
 
