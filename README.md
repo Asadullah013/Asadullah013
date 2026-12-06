@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Asadullah%20Magsi&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20NLP%20%C2%B7%20Full-Stack%20%C2%B7%20Data%20Analytics&descAlignY=62&descSize=17" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Asadullah%20Magsi&fontSize=50&fontColor=ffffff&fontAlignY=42" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=640&lines=AI+%2F+NLP+Researcher;MERN+Stack+Developer;Data+Analyst;BSCS+Student+%40+SMIU" alt="Typing SVG" />
 
@@ -17,7 +17,7 @@
 ### 👨‍💻 About
 
 - 🎓 BSCS student at **SMIU**
-- 🔬 **AI / NLP** research
+- 🔬 Independent **AI / NLP** research
 - 🌐 Building full-stack apps with **MERN**
 - 📊 Python and data analytics
 
@@ -73,8 +73,7 @@
 <div align="center">
 
 <img src="https://img.shields.io/github/followers/Asadullah013?style=for-the-badge&logo=github&color=1D4ED8&labelColor=0F172A" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Asadullah013?style=for-the-badge&logo=github&color=1D4ED8&labelColor=0F172A" alt="Stars" />
-<img src="https://img.shields.io/badge/Public%20Repos-View-1D4ED8?style=for-the-badge&logo=github&labelColor=0F172A" alt="Repos" />
+<img src="https://komarev.com/ghpvc/?username=Asadullah013&label=Profile%20Views&color=1D4ED8&style=for-the-badge&labelColor=0F172A" alt="Views" />
 
 <br/><br/>
 
@@ -86,12 +85,8 @@
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Asadullah013&label=Profile%20Views&color=3B82F6&style=flat-square" alt="views" />
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
