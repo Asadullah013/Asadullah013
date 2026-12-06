@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Asadullah+Magsi;AI+ML+Researcher;MERN+Stack+Developer+%7C+Data+Analyst" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Asadullah+Magsi;AI+ML+Researcher;MERN+Stack+Developer;Data+Analyst" alt="Typing SVG" />
 </div>
 
 <p align="center">
