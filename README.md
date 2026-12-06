@@ -4,11 +4,6 @@
 </div>
 
 <p align="center">
-  <strong>7th Semester BSCS Student at Sindh Madressatul Islam University (SMIU)</strong><br/>
-  Researching Process Reward Models (PRM) for mathematical reasoning &amp; LLM evaluation | Building high-impact web &amp; data-driven applications.
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/asadullah-magsi-808597322/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -51,4 +46,28 @@
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+### GitHub Stats
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=Asadullah013&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### Connect With Me
+
+<p>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/asadullah-magsi-808597322/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" />
+  </a>
 </p>
